@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Майнинг токенов VK</title>
+  <!-- Подключение VK Bridge -->
+  <script src="https://unpkg.com/@vkontakte/vk-bridge/dist/browser.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>Майнинг токенов за контент VK</h1>
+    <button id="auth-btn">Авторизоваться через VK</button>
+    <div id="user-info"></div>
+
+    <div id="mining-status" style="display: none;">
+      <p>Майнинг активен: <span id="current-content"></span></p>
+      <p>До следующего токена: <span id="timer">30</span> сек.</p>
+    </div>
+
+    <div id="balance">Токены: 0</div>
+
+    <div id="history">
+      <h3>История майнинга:</h3>
+      <ul id="mining-history"></ul>
+    </div>
+  </div>
+  <!-- Подключение JS‑кода -->
+  <script src="app.js"></script>
+</body>
+</html>
